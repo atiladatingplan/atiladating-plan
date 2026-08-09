@@ -1,0 +1,144 @@
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>قرارمون ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- بخش ورود نام -->
+    <div class="name-section" id="nameSection">
+
+        <h1>❤️ لطفاً نام خود را وارد کنید</h1>
+
+        <input
+            type="text"
+            id="nameInput"
+            placeholder="نام شما"
+            autocomplete="off"
+        >
+
+        <button id="nameConfirm">
+            تأیید
+        </button>
+
+    </div>
+
+
+    <!-- محتوای اصلی قبلی -->
+    <div class="main-section" id="mainSection">
+
+        <h1>با من میای دیت؟ ❤️</h1>
+
+        <div class="buttons" dir="ltr">
+
+            <button class="yes-button">
+                آره ❤️
+            </button>
+
+            <button class="no-button">
+                نه 💔
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- سازنده -->
+    <p class="creator">
+        این وب‌سایت توسط آتیلا ساخته شده است.<br>
+        This website was created by Atila.
+    </p>
+
+
+    <script src="script.js"></script>
+
+    <script>
+
+        const nameSection =
+            document.getElementById("nameSection");
+
+        const nameInput =
+            document.getElementById("nameInput");
+
+        const nameConfirm =
+            document.getElementById("nameConfirm");
+
+        const mainSection =
+            document.getElementById("mainSection");
+
+
+        /* در ابتدا صفحه اصلی مخفی است */
+
+        mainSection.style.display = "none";
+
+
+        /* دکمه تأیید فقط بعد از وارد کردن اسم ظاهر شود */
+
+        nameInput.addEventListener("input", function() {
+
+            if (nameInput.value.trim() !== "") {
+
+                nameConfirm.style.display = "block";
+
+            } else {
+
+                nameConfirm.style.display = "none";
+
+            }
+
+        });
+
+
+        /* تأیید نام */
+
+        nameConfirm.addEventListener("click", function() {
+
+            const name =
+                nameInput.value.trim();
+
+
+            if (name === "") {
+                return;
+            }
+
+
+            /*
+                ذخیره نام برای مراحل بعدی
+            */
+
+            sessionStorage.setItem(
+                "visitorName",
+                name
+            );
+
+
+            /*
+                مخفی کردن ورود نام
+            */
+
+            nameSection.style.display = "none";
+
+
+            /*
+                نمایش صفحه اصلی قبلی
+            */
+
+            mainSection.style.display = "block";
+
+        });
+
+    </script>
+
+</body>
+
+</html>
+```

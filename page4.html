@@ -1,0 +1,244 @@
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>مرحله چهارم</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            background-color: lightpink;
+
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            transition: all 1s ease;
+        }
+
+        .date-button {
+            display: none;
+
+            margin-top: 25px;
+            padding: 15px 30px;
+
+            font-size: 22px;
+
+            cursor: pointer;
+
+            border: none;
+            border-radius: 10px;
+
+            background-color: white;
+        }
+
+        .date-selection {
+            display: none;
+
+            width: 90%;
+            max-width: 500px;
+
+            margin-top: 30px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .days {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 10px;
+
+            margin-bottom: 30px;
+        }
+
+        .times {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 10px;
+        }
+
+        .days button,
+        .times button {
+            padding: 13px 8px;
+
+            border: none;
+            border-radius: 10px;
+
+            background-color: white;
+
+            font-size: 17px;
+
+            cursor: pointer;
+        }
+
+        .days button:hover,
+        .times button:hover {
+            background-color: #ffe1e7;
+        }
+
+        .days button.selected,
+        .times button.selected {
+            background-color: #ff6b81;
+            color: white;
+        }
+
+        .confirm-button {
+            display: none;
+
+            margin-top: 25px;
+
+            padding: 14px 35px;
+
+            background-color: #28a745;
+            color: white;
+
+            border: none;
+            border-radius: 10px;
+
+            font-size: 20px;
+
+            cursor: pointer;
+        }
+
+        .confirm-button:hover {
+            background-color: #218838;
+        }
+
+        .confirmation-message {
+            margin-top: 20px;
+
+            font-size: 20px;
+
+            font-weight: bold;
+        }
+
+        .share-button {
+            margin-top: 30px;
+
+            padding: 12px 25px;
+
+            background-color: #007bff;
+            color: white;
+
+            border: none;
+            border-radius: 10px;
+
+            font-size: 18px;
+
+            cursor: pointer;
+        }
+
+        .share-button:hover {
+            background-color: #0069d9;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <h1>📅 تاریخ دیت را انتخاب کن ❤️</h1>
+
+
+    <button class="date-button">
+        تنظیم تاریخ
+    </button>
+
+
+    <div class="date-selection">
+
+        <div class="section-title">
+            روز مورد نظر را انتخاب کن:
+        </div>
+
+
+        <div class="days">
+
+            <button>شنبه</button>
+            <button>یکشنبه</button>
+            <button>دوشنبه</button>
+            <button>سه‌شنبه</button>
+
+            <button>چهارشنبه</button>
+            <button>پنجشنبه</button>
+            <button>جمعه</button>
+
+        </div>
+
+
+        <div class="section-title">
+            ساعت مورد نظر را انتخاب کن:
+        </div>
+
+
+        <div class="times">
+
+            <button>۱۰:۰۰</button>
+            <button>۱۱:۰۰</button>
+            <button>۱۲:۰۰</button>
+            <button>۱۳:۰۰</button>
+
+            <button>۱۴:۰۰</button>
+            <button>۱۵:۰۰</button>
+            <button>۱۶:۰۰</button>
+            <button>۱۷:۰۰</button>
+
+            <button>۱۸:۰۰</button>
+            <button>۱۹:۰۰</button>
+            <button>۲۰:۰۰</button>
+            <button>۲۱:۰۰</button>
+
+            <button>۲۲:۰۰</button>
+
+        </div>
+
+
+        <button class="confirm-button">
+            تأیید انتخاب
+        </button>
+
+
+        <div class="confirmation-message"></div>
+
+    </div>
+
+
+    <button class="share-button" id="shareButton">
+        📤 بفرست برام
+    </button>
+
+
+    <script src="page4.js"></script>
+
+</body>
+
+</html>
+```

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مرحله سوم</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            transition: all 1s ease;
+        }
+
+        .items-button {
+            display: none;
+            margin-top: 25px;
+            padding: 15px 30px;
+            font-size: 22px;
+            cursor: pointer;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .place-choices {
+            display: none;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px 20px;
+            width: 500px;
+            margin-top: 25px;
+        }
+
+        .place-choices button {
+            width: 150px;
+            padding: 15px 10px;
+            font-size: 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>کجا بریم؟ ❤️</h1>
+
+    <button class="items-button">دیدن گزینه‌ها</button>
+
+    <div class="place-choices">
+        <button>🎬 بریم سینما</button>
+        <button>🎢 بریم شهربازی</button>
+        <button>🌳 بریم پارک</button>
+        <button>🍽️ بریم رستوران</button>
+        <button>☕ بریم کافی شاپ</button>
+    </div>
+
+    <script src="page3.js"></script>
+
+</body>
+</html>
